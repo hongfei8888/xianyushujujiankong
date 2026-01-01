@@ -1,0 +1,32 @@
+# ==================== 闲鱼雷达配置文件 ====================
+
+# ----- 浏览器配置 -----
+# headless: 是否无头模式 (true/false)
+# timeout_ms: 页面加载超时时间(毫秒)
+# user_data_dir: 浏览器用户数据目录
+
+headless=false
+timeout_ms=15000
+user_data_dir=data/chromium_profile
+
+# ----- 采集配置 -----
+# delay_min/delay_max: 请求间隔范围(秒)
+# no_login_check: 跳过登录确认 (true/false)
+# download_images: 是否下载商品图片到本地 (true/false)
+
+delay_min=3
+delay_max=8
+no_login_check=False
+download_images=false
+
+# ----- 自动采集调度配置 -----
+# scheduler_mode: 调度模式
+#   - disabled: 禁用自动采集（默认）
+#   - interval: 按固定间隔采集
+#   - time: 按固定时间点采集
+# scheduler_interval: 采集间隔（小时），仅当 scheduler_mode=interval 时有效
+# scheduler_times: 每天采集时间（逗号分隔），仅当 scheduler_mode=time 时有效
+
+scheduler_mode=disabled
+scheduler_interval=6
+scheduler_times=09:00,18:00

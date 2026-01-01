@@ -1,0 +1,13 @@
+# 闲鱼商品链接配置
+# 每行一个链接，以 # 开头的行为注释
+# 链接数量不限
+
+https://www.goofish.com/item?id=975077512119&spm=widle.12011849.0.0&ut_sk=
+https://www.goofish.com/item?id=963926622942&spm=widle.12011849.copy.detail&ut_sk=1.aJrge7UugE8DANLAp9xKR/wl_21407387_1767151567787.copy.detail.963926622942.2851545037
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.3.2dc843294wMgm8&id=961471613523&categoryId=202036301
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.6.2dc843294wMgm8&id=954703930761&categoryId=202036301
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.11.2dc843294wMgm8&id=892529109426&categoryId=202036301
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.13.2dc843294wMgm8&id=962347542580&categoryId=202036301
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.20.2dc843294wMgm8&id=902577749724&categoryId=202036301
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.7.2dc843294wMgm8&id=930500810740&categoryId=202036301
+https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.2.a2f87ff5C0Z4S2&id=991275052178&categoryId=201453616
